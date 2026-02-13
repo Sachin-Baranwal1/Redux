@@ -1,0 +1,17 @@
+@import 'tailwindcss' ;
+* {
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', sans-serif;
+  --c1 : #1e30cd;
+  --c2 : #DDAED3;
+  --c3 : #6CA651;
+  --c4 : #628141;
+  --c5 : rgb(195, 17, 12);
+  --c6: rgb(116, 10, 3);
+  --c7 : #BFC9D1;
+}
+
+html, body,#root {
+  height: 100%;
+  width: 100%;
+}
